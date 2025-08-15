@@ -1,4 +1,4 @@
-# Mobile Tracker - Mini Project
+# Mobile Tracker - Mini Project 
 
 This is a simple mobile location tracking web application developed as a mini project by **Vipashana Kharate**, an MCA student from **Ahilyadevi Holkar Solapur University**.
 
